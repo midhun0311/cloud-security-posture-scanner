@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# LocalStack / Docker
+localstack/
+*.localstack/
+
+# Logs
+*.log
+logs/
+
+# Reports (generated)
+reports/
+*.html
+*.json
+*.csv
+
+# Coverage
+.coverage.*
+coverage.xml
+
+# Type checking
+*.pyi
+.stubs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
